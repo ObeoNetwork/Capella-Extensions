@@ -74,7 +74,7 @@ jobs:
     - name: Configure AWS credentials
       uses: aws-actions/configure-aws-credentials@v6.3.2
       with:
-        role-to-assume: arn:aws:iam::703721225567:role/s3-obeo-mirror-capellaext-push-from-obeonw-capellaext-github
+        role-to-assume: arn:aws:iam::703721225567:role/s3-obeo-onwagg-relase-cap-ext-push-from-onw-capellaext-github
         aws-region: eu-west-1
 
     - name: Check AWS authentication
