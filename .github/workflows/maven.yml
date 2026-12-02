@@ -85,5 +85,5 @@ jobs:
       run: |
         aws s3 cp \
           ${{ steps.prepare_deploy.outputs.TAG_OR_BRANCH }} \
-          "s3://capella-extensions/${{ steps.prepare_deploy.outputs.TAG_OR_BRANCH }}/" --recursive
+          "s3://obeo-networkaggregation-releases/capella-extensions/${{ steps.prepare_deploy.outputs.TAG_OR_BRANCH }}/" --recursive
 
