@@ -63,7 +63,6 @@
 
    <bundle id="org.apache.xmlgraphics" version="2.11.0.v20250506-1400"/>
    <bundle id="org.apache.commons.lang3" version="3.18.0"/>
-   <bundle id="org.w3c.dom.events" version="3.0.0.draft20060413_v201105210656"/>
 
    <category-def name="generators" label="Documentation and Code generators">
       <description>
