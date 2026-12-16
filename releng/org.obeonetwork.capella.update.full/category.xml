@@ -34,7 +34,16 @@
    <feature id="org.eclipse.acceleo.query.source" version="0.0.0">
       <category name="m2doc"/>
    </feature>
+   <feature id="org.eclipse.acceleo.query.ui" version="0.0.0">
+      <category name="m2doc"/>
+   </feature>
+   <feature id="org.eclipse.acceleo.query.ui.source" version="0.0.0">
+      <category name="m2doc"/>
+   </feature>
    <feature id="org.eclipse.acceleo.query.jdt" version="0.0.0">
+      <category name="m2doc"/>
+   </feature>
+   <feature id="org.eclipse.acceleo.query.sirius" version="0.0.0">
       <category name="m2doc"/>
    </feature>
    <feature id="org.eclipse.license" version="0.0.0">
