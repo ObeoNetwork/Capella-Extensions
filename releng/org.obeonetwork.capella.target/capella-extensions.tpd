@@ -15,7 +15,7 @@ with requirements
 
 include "https://raw.githubusercontent.com/ObeoNetwork/M2Doc/refs/heads/master/releng/org.obeonetwork.m2doc.targetplatforms/capella-2026.12.0/m2doc-capella-2026.12.0.tpd"
 
-location "https://s3-eu-west-1.amazonaws.com/obeo-m2doc-releases/master/nightly/repository" {
+location "https://s3-eu-west-1.amazonaws.com/obeo-m2doc-releases/5.0.1/repository" {
 	org.obeonetwork.m2doc.feature.feature.group lazy
 	org.obeonetwork.m2doc.sirius.feature.feature.group lazy
 	org.obeonetwork.m2doc.ui.feature.feature.group lazy
